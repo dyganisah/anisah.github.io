@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+
+       header {
+            background-color: #FFC0CB;
+            padding: 15px 25px;
+            display: flex;
+            justify-content: flex-end; 
+            align-items: center;
+        }
+
+        header nav a {
+            color: black;
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 18px;
+            margin: 0 15px;
+        }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* ===== CONTENT ===== */
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 8px;
+        }
+
+        h2, h3 {
+            text-align: center;
+        }
+
+        /* Contact links */
+        .contact-links {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .contact-links a {
+            display: block;
+            margin: 10px 0;
+            color: #333;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .contact-links a i {
+            margin-right: 8px;
+            font-size: 18px;
+        }
+
+        .contact-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Form */
+        form {
+            margin-top: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px;
+            width: 100%;
+            background-color: #FFC0CB;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #ff9eb5;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <nav>
+        <a href="index.html">Index</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- CONTENT -->
+<div class="container">
+
+    <h2>Contact Me</h2>
+
+    <!-- Contact Links -->
+    <div class="contact-links">
+        <a href="https://www.instagram.com/dyg_anisah?igsh=emFqYTgzanA5aGF3" target="_blank">
+            <i class="fab fa-instagram"></i> Instagram
+        </a>
+
+        <a href="mailto:dyganisah15@gmail.com">
+            ✉️ Email: dyganisah15@gmail.com
+        </a>
+    </div>
+
+    <!-- Comment & Q&A Form -->
+    <h3>Leave a Comment & Q&A</h3>
+
+    <form action="mailto:dyganisah15@gmail.com" method="post" enctype="text/plain">
+
+        <label for="name">Name</label>
+        <input type="text" id="name" name="Name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="Email" required>
+
+        <label for="comment">Comment</label>
+        <textarea id="comment" name="Comment" rows="4"></textarea>
+
+        <h3>Q & A</h3>
+
+        <label>What course are you studying?</label>
+        <textarea name="Q1 - Course" rows="2"></textarea>
+
+        <label>What do you enjoy most about university life?</label>
+        <textarea name="Q2 - University Life" rows="2"></textarea>
+
+        <label>Any question or message for me?</label>
+        <textarea name="Q3 - Message" rows="2"></textarea>
+
+        <button type="submit">Send</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
